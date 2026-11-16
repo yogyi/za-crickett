@@ -13,7 +13,7 @@ export const reviews: Review[] = [
       "The Signature bat felt like it was made for my game from the first ball. The custom weight and profile made a real difference at the crease.",
     name: "Rahul Mehta",
     initial: "R",
-    avatarColor: "#4b2e63",
+    avatarColor: "#171717",
   },
   {
     id: "2",
@@ -53,7 +53,7 @@ export const reviews: Review[] = [
       "ZA is a very good cricket gear company. Great bats from trusted developers and excellent customer service before and after purchase.",
     name: "Khush Anand",
     initial: "K",
-    avatarColor: "#7c3aed",
+    avatarColor: "#404040",
   },
   {
     id: "7",
@@ -77,7 +77,7 @@ export const reviews: Review[] = [
       "Custom engraving on my Signature bat was done perfectly. Delivery was on time and the bat plays beautifully. Achieve Greatness indeed.",
     name: "Anshuman Saini",
     initial: "A",
-    avatarColor: "#4b2e63",
+    avatarColor: "#171717",
   },
   {
     id: "10",

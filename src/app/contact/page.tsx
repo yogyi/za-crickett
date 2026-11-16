@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Image from "next/image";
 import Link from "next/link";
 import {
   ArrowRight,
@@ -46,7 +45,7 @@ const channels = [
     value: CONTACT_PHONE_DISPLAY,
     href: `tel:${CONTACT_PHONE_TEL}`,
     icon: Phone,
-    hint: "Call the Singapore team",
+    hint: "Call the team",
   },
   {
     label: "Instagram",
@@ -81,93 +80,61 @@ export default function ContactPage() {
     <div className="bg-white">
       {/* Hero */}
       <section className="relative overflow-hidden bg-zinc-950 text-white">
-        <div className="absolute inset-0 bg-gradient-to-br from-brand via-[#3a234d] to-zinc-950" />
-        <div className="absolute inset-0 pattern-dots-light opacity-20" />
-        <div className="absolute -top-32 right-0 h-[min(80vw,520px)] w-[min(80vw,520px)] rounded-full bg-brand-glow/15 blur-3xl" />
-        <div className="absolute -bottom-24 left-0 h-72 w-72 rounded-full bg-violet-500/10 blur-3xl" />
-
         <div className="relative max-w-[1800px] mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-20 lg:py-24">
-          <div className="grid lg:grid-cols-12 gap-10 lg:gap-8 items-center">
-            <div className="lg:col-span-6 xl:col-span-5 relative z-10">
-              <p className="text-xs font-semibold uppercase tracking-[0.22em] text-violet-200/90 mb-5">
-                Singapore · Direct support
-              </p>
-              <h1 className="text-4xl sm:text-5xl lg:text-[3.5rem] font-bold tracking-tight leading-[1.05] text-balance">
-                Let&apos;s talk cricket.
-              </h1>
-              <p className="mt-5 text-base sm:text-lg text-purple-100/80 leading-relaxed max-w-lg text-pretty">
-                Orders, custom Signature bats, sizing, or sponsorship — write us
-                and we&apos;ll reply with clear next steps.
-              </p>
-              <div className="mt-9 flex flex-wrap gap-3">
-                <a
-                  href={`mailto:${CONTACT_EMAIL}`}
-                  className="inline-flex items-center gap-2 px-6 py-3.5 rounded-full bg-white text-brand font-semibold text-sm hover:bg-violet-100 transition-colors active:scale-[0.98]"
-                >
-                  <EnvelopeSimple size={18} weight="bold" />
-                  Email the team
-                </a>
-                <a
-                  href={WHATSAPP_URL}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 px-6 py-3.5 rounded-full border border-white/30 text-white font-semibold text-sm hover:bg-white/10 transition-colors active:scale-[0.98]"
-                >
-                  <WhatsappLogo size={18} weight="fill" />
-                  WhatsApp {CONTACT_PHONE_DISPLAY}
-                </a>
-                <a
-                  href="#message"
-                  className="inline-flex items-center gap-2 px-6 py-3.5 rounded-full border border-white/30 text-white font-semibold text-sm hover:bg-white/10 transition-colors active:scale-[0.98]"
-                >
-                  Send a message
-                  <ArrowRight size={16} weight="bold" />
-                </a>
-              </div>
-              <p className="mt-8 text-sm text-purple-200/55">
-                Usually reply within one business day ·{" "}
-                <a
-                  href={`tel:${CONTACT_PHONE_TEL}`}
-                  className="text-purple-100/80 underline-offset-4 hover:underline hover:text-white transition-colors"
-                >
-                  {CONTACT_PHONE_DISPLAY}
-                </a>
-                {" · "}
-                <a
-                  href="https://instagram.com/_zacricket"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-purple-100/80 underline-offset-4 hover:underline hover:text-white transition-colors"
-                >
-                  @_zacricket
-                </a>
-              </p>
-            </div>
-
-            {/* Cutout bat — same treatment as homepage hero */}
-            <div className="lg:col-span-6 xl:col-span-7 relative min-h-[280px] sm:min-h-[360px] lg:min-h-[480px]">
-              <div
-                className="absolute inset-0 flex items-center justify-center"
-                aria-hidden="true"
+          <div className="max-w-2xl relative z-10">
+            <p className="text-xs font-semibold uppercase tracking-[0.22em] text-accent-warm mb-5">
+              Direct support
+            </p>
+            <h1 className="text-4xl sm:text-5xl lg:text-[3.5rem] font-bold tracking-tight leading-[1.05] text-balance">
+              Let&apos;s talk cricket.
+            </h1>
+            <p className="mt-5 text-base sm:text-lg text-zinc-400 leading-relaxed max-w-lg text-pretty">
+              Orders, custom Signature bats, sizing, or sponsorship — write us
+              and we&apos;ll reply with clear next steps.
+            </p>
+            <div className="mt-9 flex flex-wrap gap-3">
+              <a
+                href={`mailto:${CONTACT_EMAIL}`}
+                className="inline-flex items-center gap-2 px-6 py-3.5 rounded-full bg-white text-zinc-950 font-semibold text-sm hover:bg-zinc-100 transition-colors active:scale-[0.98]"
               >
-                <div className="relative aspect-[3/4] h-full max-h-[min(72vh,520px)] w-auto max-w-[min(100%,380px)]">
-                  <div className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 aspect-square w-[90%]">
-                    <div className="hero-boundary-ring absolute inset-0 opacity-70" />
-                    <div className="hero-boundary-ring absolute inset-[10%] opacity-40" />
-                    <div className="hero-product-glow absolute inset-[14%] rounded-full" />
-                  </div>
-                  <Image
-                    src="/images/products/the-signature/signature-01.jpg"
-                    alt="ZA Signature cricket bat"
-                    fill
-                    unoptimized
-                    priority
-                    className="object-contain object-center drop-shadow-[0_36px_60px_rgba(0,0,0,0.55)]"
-                    sizes="(max-width: 1024px) 70vw, 420px"
-                  />
-                </div>
-              </div>
+                <EnvelopeSimple size={18} weight="bold" />
+                Email the team
+              </a>
+              <a
+                href={WHATSAPP_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 px-6 py-3.5 rounded-full border border-white/25 text-white font-semibold text-sm hover:bg-white/5 transition-colors active:scale-[0.98]"
+              >
+                <WhatsappLogo size={18} weight="fill" />
+                WhatsApp {CONTACT_PHONE_DISPLAY}
+              </a>
+              <a
+                href="#message"
+                className="inline-flex items-center gap-2 px-6 py-3.5 rounded-full border border-white/25 text-white font-semibold text-sm hover:bg-white/5 transition-colors active:scale-[0.98]"
+              >
+                Send a message
+                <ArrowRight size={16} weight="bold" />
+              </a>
             </div>
+            <p className="mt-8 text-sm text-zinc-500">
+              Usually reply within one business day ·{" "}
+              <a
+                href={`tel:${CONTACT_PHONE_TEL}`}
+                className="text-zinc-300 underline-offset-4 hover:underline hover:text-white transition-colors"
+              >
+                {CONTACT_PHONE_DISPLAY}
+              </a>
+              {" · "}
+              <a
+                href="https://instagram.com/_zacricket"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-zinc-300 underline-offset-4 hover:underline hover:text-white transition-colors"
+              >
+                @_zacricket
+              </a>
+            </p>
           </div>
         </div>
       </section>
@@ -242,23 +209,21 @@ export default function ContactPage() {
               </div>
 
               <div className="relative overflow-hidden rounded-3xl bg-zinc-950 text-white p-6 sm:p-8">
-                <div className="absolute inset-0 bg-gradient-to-br from-brand/80 via-transparent to-fuchsia-600/20" />
-                <div className="absolute inset-0 pattern-dots-light opacity-20" />
                 <div className="relative">
-                  <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-violet-200">
+                  <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-accent-warm">
                     The Signature
                   </p>
                   <h3 className="mt-2 text-xl font-bold tracking-tight">
                     Custom bat enquiries
                   </h3>
-                  <p className="mt-3 text-sm text-purple-100/85 leading-relaxed text-pretty">
+                  <p className="mt-3 text-sm text-zinc-400 leading-relaxed text-pretty">
                     Tell us your preferred weight, profile, handle shape, and
                     engraving. We confirm specs and timeline before anything is
                     built.
                   </p>
                   <Link
                     href="/product/the-signature"
-                    className="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-white hover:text-violet-200 transition-colors"
+                    className="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-white hover:text-accent-warm transition-colors"
                   >
                     View The Signature
                     <ArrowRight size={14} weight="bold" />
@@ -278,8 +243,8 @@ export default function ContactPage() {
                   Send a message
                 </h2>
                 <p className="mt-2 text-sm text-zinc-600 mb-8 max-w-md text-pretty">
-                  Share a few details and we&apos;ll open a draft email to our
-                  team — ready for you to send.
+                  Share a few details and we&apos;ll send your message straight
+                  to the ZA Cricket team.
                 </p>
                 <ContactForm />
               </div>

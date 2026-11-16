@@ -51,12 +51,12 @@ export function SplashScreen() {
         />
       </div>
 
-      <p className="splash-tagline mt-4 text-[11px] sm:text-xs font-bold uppercase tracking-[0.35em] text-purple-900/70">
+      <p className="splash-tagline mt-4 text-[11px] sm:text-xs font-bold uppercase tracking-[0.35em] text-zinc-500">
         Achieve Greatness
       </p>
 
-      <div className="mt-7 h-[3px] w-40 sm:w-48 overflow-hidden rounded-full bg-purple-100">
-        <div className="splash-bar h-full w-full rounded-full bg-gradient-to-r from-purple-700 via-purple-500 to-purple-700" />
+      <div className="mt-7 h-[3px] w-40 sm:w-48 overflow-hidden rounded-full bg-zinc-200">
+        <div className="splash-bar h-full w-full rounded-full bg-gradient-to-r from-zinc-900 via-zinc-600 to-zinc-900" />
       </div>
     </div>
   );

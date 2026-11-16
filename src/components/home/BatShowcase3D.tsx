@@ -31,11 +31,19 @@ const showcaseBats = [
     image: "/images/products/the-signature/signature-01.jpg",
     href: "/product/the-signature",
   },
+  {
+    name: "The Viper",
+    price: 1499,
+    tag: "Player grade",
+    specs: ["Finest willow we source", "Highest performance", "Flagship edition"],
+    image: "/images/za-logo.png",
+    href: "/product/the-viper",
+  },
 ];
 
 export function BatShowcase3D() {
   return (
-    <section className="py-16 sm:py-20 lg:py-28 bg-mesh-purple overflow-hidden">
+    <section className="py-16 sm:py-20 lg:py-28 bg-zinc-50 overflow-hidden">
       <div className="max-w-[1800px] mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-8 sm:mb-10">
           <span className="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full badge-shimmer text-white text-xs font-semibold uppercase tracking-wider mb-4">
@@ -46,8 +54,8 @@ export function BatShowcase3D() {
             Explore our bat range in 3D
           </h2>
           <p className="mt-3 text-zinc-600 max-w-xl mx-auto text-sm sm:text-base">
-            Three English willow bats for every level — swipe on mobile, hover to
-            tilt on desktop.
+            Four bats for every level — swipe on mobile, hover to tilt on
+            desktop.
           </p>
         </div>
 

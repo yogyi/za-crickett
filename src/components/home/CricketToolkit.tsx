@@ -12,13 +12,13 @@ import {
 } from "@phosphor-icons/react";
 
 const batGuide = [
-  { weight: "2.7–2.8 lbs", player: "Junior / U15", feel: "Light pick-up" },
-  { weight: "2.9–2.10 lbs", player: "Club & school", feel: "Balanced" },
-  { weight: "2.11–2.12 lbs", player: "League / adult", feel: "Power focused" },
+  { weight: "1100–1140 g", player: "Junior / U15", feel: "Light pick-up" },
+  { weight: "1160–1200 g", player: "Club & school", feel: "Balanced" },
+  { weight: "1220–1260 g", player: "League / adult", feel: "Power focused" },
 ];
 
 const careTips = [
-  "Oil your bat lightly every 2–3 weeks in Singapore humidity",
+  "Oil your bat lightly every 2–3 weeks in humid climates",
   "Store in a cool, dry bag — never leave in a hot car boot",
   "Knock in new bats for 4–6 hours before match use",
   "Use a toe guard on hard synthetic pitches",
@@ -26,20 +26,18 @@ const careTips = [
 
 export function CricketToolkit() {
   return (
-    <section className="py-20 lg:py-28 bg-mesh-purple relative overflow-hidden">
-      <div className="absolute top-0 right-0 w-96 h-96 bg-brand-glow/10 rounded-full blur-3xl -translate-y-1/2 translate-x-1/3 pointer-events-none" />
-
+    <section className="py-20 lg:py-28 bg-zinc-50 relative overflow-hidden">
       <div className="max-w-[1800px] mx-auto px-4 sm:px-6 lg:px-8 relative">
         <div className="text-center mb-12">
-          <span className="inline-block px-4 py-1.5 rounded-full bg-brand-subtle text-brand text-xs font-semibold uppercase tracking-wider mb-4">
+          <span className="inline-block text-xs font-semibold uppercase tracking-[0.2em] text-zinc-500 mb-4">
             Player Toolkit
           </span>
           <h2 className="text-3xl lg:text-4xl font-bold tracking-tight text-zinc-900">
             Gear smarter, play better
           </h2>
           <p className="mt-3 text-zinc-600 max-w-xl mx-auto">
-            Practical guides from our team — built for Singapore&apos;s heat,
-            humidity, and playing surfaces.
+            Practical guides from our team — bat weight, care, and sizing for
+            wherever you play.
           </p>
         </div>
 
@@ -95,22 +93,20 @@ export function CricketToolkit() {
             </Link>
           </div>
 
-          {/* Singapore care */}
-          <div className="lg:col-span-5 bg-gradient-to-br from-brand via-brand-light to-violet-600 rounded-3xl p-6 lg:p-8 text-white relative overflow-hidden">
-            <div className="absolute -bottom-8 -right-8 w-40 h-40 bg-white/10 rounded-full blur-2xl" />
+          <div className="lg:col-span-5 bg-zinc-950 rounded-3xl p-6 lg:p-8 text-white relative overflow-hidden">
             <div className="relative">
               <div className="flex items-center gap-3 mb-6">
-                <div className="h-11 w-11 rounded-2xl bg-white/15 flex items-center justify-center">
-                  <Sun size={24} weight="duotone" />
+                <div className="h-11 w-11 rounded-2xl bg-white/10 flex items-center justify-center">
+                  <Sun size={24} weight="regular" />
                 </div>
                 <div>
-                  <h3 className="font-bold">Singapore care tips</h3>
-                  <p className="text-sm text-white/70">Tropical climate edition</p>
+                  <h3 className="font-bold">Bat care tips</h3>
+                  <p className="text-sm text-zinc-400">Keep your willow match-ready</p>
                 </div>
               </div>
               <ul className="space-y-3">
                 {careTips.map((tip) => (
-                  <li key={tip} className="flex gap-3 text-sm leading-relaxed text-white/90">
+                  <li key={tip} className="flex gap-3 text-sm leading-relaxed text-zinc-300">
                     <Drop size={16} weight="fill" className="shrink-0 mt-0.5 text-accent-warm" />
                     {tip}
                   </li>
@@ -118,7 +114,7 @@ export function CricketToolkit() {
               </ul>
               <Link
                 href="/bundles"
-                className="inline-flex items-center gap-2 mt-6 px-5 py-2.5 bg-white text-brand font-semibold rounded-xl text-sm hover:bg-accent-cream transition-colors active:scale-[0.98]"
+                className="inline-flex items-center gap-2 mt-6 px-5 py-2.5 bg-white text-zinc-950 font-semibold rounded-xl text-sm hover:bg-zinc-100 transition-colors active:scale-[0.98]"
               >
                 <Package size={16} weight="bold" />
                 View bundles
@@ -159,7 +155,7 @@ export function CricketToolkit() {
           {/* Compare bats */}
           <div className="lg:col-span-8 bg-white rounded-3xl border border-border p-6 lg:p-8 shadow-sm">
             <h3 className="font-bold text-zinc-900 mb-5">Which ZA bat is right for you?</h3>
-            <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
               {[
                 {
                   name: "The Signature",
@@ -175,7 +171,7 @@ export function CricketToolkit() {
                   best: "Competitive cricket",
                   highlight: "Grade 1 willow, lighter and more responsive",
                   href: "/product/the-eagle",
-                  accent: "bg-violet-100 text-violet-700",
+                  accent: "bg-zinc-100 text-zinc-800",
                 },
                 {
                   name: "The Monarch",
@@ -184,6 +180,14 @@ export function CricketToolkit() {
                   highlight: "Grade 2 willow with a solid pick-up",
                   href: "/product/the-monarch",
                   accent: "bg-accent-cream text-amber-700",
+                },
+                {
+                  name: "The Viper",
+                  priceAmount: 1499,
+                  best: "Players who want the flagship bat",
+                  highlight: "Player-grade willow, highest performance",
+                  href: "/product/the-viper",
+                  accent: "bg-zinc-900 text-white",
                 },
               ].map((bat) => (
                 <Link

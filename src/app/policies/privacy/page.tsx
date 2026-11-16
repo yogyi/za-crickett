@@ -46,7 +46,7 @@ Technical logs. Our host may record an IP address and basic browser details to r
   },
   {
     title: "Your choices",
-    content: `Email ${CONTACT_EMAIL} to ask what we hold about you, to correct it, or to ask us to delete an enquiry or order message we no longer need. You can empty the cart yourself in the browser. You can use the shop without the chat assistant, and you can order only if you choose to continue on WhatsApp.`,
+    content: `Email ${CONTACT_EMAIL} to ask what we hold about you, to correct it, or to ask us to delete an enquiry or order message we no longer need. You can empty the cart yourself in the browser. You can use the shop without the chat assistant. You can buy on the Site by card, or enquire on WhatsApp.`,
   },
   {
     title: "Singapore law",
@@ -60,7 +60,7 @@ export default function PrivacyPolicyPage() {
     <PolicyLayout
       title="Privacy Policy"
       sections={sections}
-      lastUpdated="28 September 2026"
+      lastUpdated="16 November 2026"
     />
   );
 }

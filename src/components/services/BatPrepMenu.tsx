@@ -115,7 +115,7 @@ export function BatPrepMenu({ compact = false }: { compact?: boolean }) {
                 <div className="flex items-start justify-between gap-3">
                   <p
                     className={`text-[11px] font-semibold uppercase tracking-[0.2em] ${
-                      highlighted ? "text-violet-300" : "text-brand"
+                      highlighted ? "text-accent-warm" : "text-brand"
                     }`}
                   >
                     {meta.eyebrow}
@@ -155,7 +155,7 @@ export function BatPrepMenu({ compact = false }: { compact?: boolean }) {
                         size={22}
                         weight="duotone"
                         className={`mx-auto ${
-                          highlighted ? "text-violet-300" : "text-brand"
+                          highlighted ? "text-accent-warm" : "text-brand"
                         }`}
                       />
                       <p
@@ -181,7 +181,7 @@ export function BatPrepMenu({ compact = false }: { compact?: boolean }) {
                         size={18}
                         weight="fill"
                         className={`mt-0.5 shrink-0 ${
-                          highlighted ? "text-violet-300" : "text-brand"
+                          highlighted ? "text-accent-warm" : "text-brand"
                         }`}
                       />
                       {feature}
@@ -194,7 +194,7 @@ export function BatPrepMenu({ compact = false }: { compact?: boolean }) {
                   onClick={() => addService(service.id)}
                   className={`mt-8 inline-flex w-full items-center justify-center gap-2 rounded-full px-5 py-3.5 text-sm font-semibold transition-all duration-300 ease-[cubic-bezier(0.32,0.72,0,1)] active:scale-[0.98] ${
                     highlighted
-                      ? "bg-white text-zinc-950 hover:bg-violet-100"
+                      ? "bg-white text-zinc-950 hover:bg-zinc-100"
                       : "bg-brand text-white hover:bg-brand-dark"
                   }`}
                 >

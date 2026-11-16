@@ -15,7 +15,7 @@ const reasons = [
     icon: UsersThree,
     title: "Athlete-Developed",
     description:
-      "Tested by sponsored athletes across Singapore, Hong Kong, and Kuwait — including Suryansh Gulecha, Aslan Jafri, Mahiyu Bhatia, Hafeez Khan, Shahid Wasif, and Meet Bhavsar.",
+      "Tested by sponsored athletes including Suryansh Gulecha, Aslan Jafri, Mahiyu Bhatia, Shahid Wasif, and Meet Bhavsar.",
   },
   {
     icon: MapPin,
@@ -45,13 +45,13 @@ export function WhyChooseUs() {
             Why players choose ZA
           </h2>
           <p className="mt-3 text-zinc-600 max-w-xl mx-auto">
-            Built by players, for players — six sponsored athletes test the
+            Built by players, for players — sponsored athletes test the
             bats, gloves, and pads in Singapore and Hong Kong.
           </p>
         </div>
 
         <div className="grid lg:grid-cols-2 gap-5 mb-5">
-          <div className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-brand via-brand-light to-violet-600 text-white shadow-xl shadow-brand/25 lg:row-span-2 min-h-[320px]">
+          <div className="relative overflow-hidden rounded-3xl bg-zinc-950 text-white shadow-xl shadow-black/20 lg:row-span-2 min-h-[320px]">
             <div className="absolute inset-0 pattern-dots opacity-20 pointer-events-none" />
             <div className="relative z-10 p-6 lg:p-8 flex flex-col h-full">
               <div className="h-12 w-12 flex items-center justify-center rounded-2xl bg-white/15 mb-5">
@@ -60,7 +60,7 @@ export function WhyChooseUs() {
               <h3 className="font-bold text-2xl text-white">Hand-Crafted Quality</h3>
               <p className="mt-3 text-sm leading-relaxed text-white/85 max-w-sm">
                 Every bat is hand-selected and prepared for performance —
-                athlete-tested English willow ready for Singapore conditions.
+                athlete-tested English willow ready for worldwide play.
               </p>
               <div className="mt-auto pt-6 flex items-end justify-between gap-4">
                 <Link

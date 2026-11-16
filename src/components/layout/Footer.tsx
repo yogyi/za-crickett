@@ -5,7 +5,7 @@ import { CONTACT_EMAIL } from "@/lib/contact";
 
 const shopLinks = [
   { href: "/shop/bats", label: "Bats" },
-  { href: "/shop/gloves", label: "Gloves" },
+  { href: "/shop/gloves", label: "Batting Gloves" },
   { href: "/shop/pads", label: "Batting Pads" },
   { href: "/shop/wicket-keeping", label: "Wicket Keeping" },
   { href: "/shop/accessories", label: "Accessories" },
@@ -36,13 +36,12 @@ export function Footer() {
               />
             </div>
             <p className="text-sm leading-relaxed text-zinc-400 max-w-xs">
-              Singapore-based cricket equipment built to bring out the best in
-              every player. Achieve Greatness with Grade 1 English willow,
-              tested by six sponsored athletes.
+              Cricket equipment built to bring out the best in every player.
+              Tested by sponsors globally.
             </p>
             <p className="mt-4 text-xs text-zinc-500">
-              Trusted by club players, schools, and sponsored athletes across
-              Singapore.
+              Trusted by club players, schools, and sponsored athletes
+              worldwide.
             </p>
           </div>
 

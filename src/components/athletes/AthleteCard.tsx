@@ -29,7 +29,7 @@ export function AthleteCard({ athlete, variant = "compact" }: AthleteCardProps) 
         src={athlete.image}
         alt={athlete.name}
         fill
-        className={`grayscale group-hover:grayscale-0 transition-[filter,transform] duration-700 ${scaleClass} ${
+        className={`transition-transform duration-700 ${scaleClass} ${
           athlete.imageFocus ?? "object-cover object-center"
         }`}
         sizes={
@@ -78,7 +78,9 @@ export function AthleteCard({ athlete, variant = "compact" }: AthleteCardProps) 
             <span className="block text-white/90">{rest.join(" ")}</span>
           )}
         </h3>
-        <p className="text-xs sm:text-sm text-white/75 mt-1.5">{athlete.role}</p>
+        {athlete.role ? (
+          <p className="text-xs sm:text-sm text-white/75 mt-1.5">{athlete.role}</p>
+        ) : null}
         <span className="mt-3 inline-flex items-center gap-1 text-xs font-semibold text-white/90 opacity-0 translate-y-1 group-hover:opacity-100 group-hover:translate-y-0 transition-all">
           Learn more
           <ArrowRight size={12} weight="bold" />

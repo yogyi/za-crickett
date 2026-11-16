@@ -167,7 +167,7 @@ export default function AboutPage() {
             </h2>
             <p className="mt-3 text-sm sm:text-base text-zinc-600 leading-relaxed">
               Built to help you achieve greatness — Grade 1 English willow
-              bats, gloves, and pads, tested on pitch by six sponsored
+              bats, gloves, and pads, tested on pitch by sponsored
               athletes.
             </p>
           </div>
@@ -194,21 +194,19 @@ export default function AboutPage() {
       </section>
 
       {/* CTA */}
-      <section className="relative py-12 sm:py-16 overflow-hidden">
-        <div className="absolute inset-0 bg-gradient-to-br from-brand via-brand-light to-violet-600" />
-        <div className="absolute inset-0 pattern-dots-light opacity-25" />
+      <section className="relative py-12 sm:py-16 overflow-hidden bg-zinc-950">
         <div className="relative max-w-[1800px] mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-2xl sm:text-3xl font-bold text-white tracking-tight">
             Ready to achieve greatness?
           </h2>
-          <p className="mt-3 text-sm sm:text-base text-white/80 max-w-md mx-auto">
+          <p className="mt-3 text-sm sm:text-base text-zinc-400 max-w-md mx-auto">
             A Signature bat in Grade 1 English willow, with weight, grain
             count, and handle shape set on the page.
           </p>
           <div className="mt-6 flex flex-col sm:flex-row flex-wrap justify-center gap-3">
             <Link
               href="/shop"
-              className="inline-flex items-center justify-center gap-2 px-7 py-3.5 bg-white text-brand font-semibold rounded-xl hover:bg-violet-50 transition-colors"
+              className="inline-flex items-center justify-center gap-2 px-7 py-3.5 bg-white text-zinc-950 font-semibold rounded-xl hover:bg-zinc-100 transition-colors"
             >
               Shop collection
               <ArrowRight size={18} weight="bold" />

@@ -1,1 +1,1 @@
-export { HeroCarousel as Hero } from "@/components/home/HeroCarousel";
+export { HeroBanner as Hero } from "@/components/home/HeroBanner";

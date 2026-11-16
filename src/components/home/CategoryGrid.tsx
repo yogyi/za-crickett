@@ -51,7 +51,7 @@ function CategoryCard({ cat }: { cat: ProductCategory }) {
 
 export function CategoryGrid() {
   return (
-    <section className="py-16 sm:py-20 lg:py-28 bg-mesh-purple">
+    <section className="py-16 sm:py-20 lg:py-28 bg-zinc-50">
       <div className="max-w-[1800px] mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-3 sm:gap-4 mb-6 sm:mb-10">
           <div>

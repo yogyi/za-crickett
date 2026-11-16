@@ -80,7 +80,9 @@ function AthleteProfile({
             <span className="block text-zinc-700">{rest.join(" ")}</span>
           )}
         </h2>
-        <p className="text-brand font-semibold mt-1">{athlete.role}</p>
+        {athlete.role ? (
+          <p className="text-brand font-semibold mt-1">{athlete.role}</p>
+        ) : null}
         {athlete.bio && (
           <p className="mt-5 text-zinc-600 leading-relaxed text-sm sm:text-base">
             {athlete.bio}
@@ -191,8 +193,6 @@ export default function AthletesPage() {
   return (
     <div>
       <section className="relative bg-zinc-950 text-white overflow-hidden">
-        <div className="absolute inset-0 bg-gradient-to-br from-brand/40 via-zinc-950 to-zinc-950" />
-        <div className="absolute inset-0 pattern-dots opacity-20" />
         <div className="relative max-w-[1800px] mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24 lg:py-32">
           <p className="text-xs font-semibold uppercase tracking-[0.3em] text-brand-glow mb-4">
             ZA Cricket
@@ -201,18 +201,18 @@ export default function AthletesPage() {
             ZA Stars Select
           </h1>
           <p className="mt-5 text-zinc-400 text-base sm:text-lg leading-relaxed max-w-2xl">
-            Six sponsored athletes. Real international experience. Every product
+            Sponsored athletes with real international experience. Every product
             is tested on pitch by our stars before it reaches you.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
             <span className="px-4 py-2 rounded-full bg-white/10 border border-white/15 text-sm font-medium">
-              {singaporeAthletes.length} Singapore athletes
+              {singaporeAthletes.length} Singapore
             </span>
             <span className="px-4 py-2 rounded-full bg-white/10 border border-white/15 text-sm font-medium">
-              {hongKongAthletes.length} Hong Kong athletes
+              {hongKongAthletes.length} Hong Kong
             </span>
             <span className="px-4 py-2 rounded-full bg-white/10 border border-white/15 text-sm font-medium">
-              {kuwaitAthletes.length} Kuwait athlete
+              {kuwaitAthletes.length} Kuwait
             </span>
           </div>
         </div>
@@ -231,7 +231,7 @@ export default function AthletesPage() {
               </h2>
             </div>
           </div>
-          <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-3 sm:gap-4">
+          <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-3 sm:gap-4">
             {athletes.map((athlete) => (
               <div key={athlete.id} className="space-y-3">
                 <AthleteCard athlete={athlete} />

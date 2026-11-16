@@ -20,7 +20,7 @@ export interface AssistantMessageInput {
 const SITE_LINKS = [
   { label: "Shop all products", href: "/shop" },
   { label: "Compare cricket bats", href: "/shop/bats" },
-  { label: "Shop gloves", href: "/shop/gloves" },
+  { label: "Shop batting gloves", href: "/shop/gloves" },
   { label: "Shop batting pads", href: "/shop/pads" },
   { label: "Shop wicket-keeping gear", href: "/shop/wicket-keeping" },
   { label: "View bundles", href: "/bundles" },
@@ -124,6 +124,7 @@ BAT-FITTING GUIDANCE
 - The Monarch (S$399) is the Grade 2 English willow bat for club and school players, with a solid pick-up.
 - The Eagle (S$599) is the Grade 1 bat for competitive cricket, with cleaner grains and a lighter, more responsive profile.
 - The Signature (S$799) is the fully custom Grade 1 bat on the same willow as the Eagle. The page sets weight, grain count, and handle shape. Profile, grip, and pick-up are confirmed on WhatsApp.
+- The Viper (S$1,499) is the flagship player-grade bat, built from the finest willow we source for the highest level of performance.
 - AS04 batting gloves (S$95) are the ZA × Hound Abhishek Sharma 04 collaboration.
 - Players batting gloves are S$50. Ghost batting gloves are S$65. Players batting pads are S$90. Keeping gloves are S$75. Keeping pads are S$65. The custom duffel bag is S$199.
 - The Signature supports 1080-1300g in 10g steps, 6-12 grains, Round/Oval/Semi-Oval handles, and optional engraving.
@@ -168,7 +169,7 @@ export function getFallbackAssistantReply(message: string): AssistantReply {
   if (query.includes("bat")) {
     return {
       answer:
-        "ZA Cricket has three English willow bats: The Monarch at S$399 for club and school Grade 2 cricket, The Eagle at S$599 for Grade 1 competitive cricket, and The Signature at S$799 for a fully custom Grade 1 build. Your playing level, current bat weight, style, and budget will help identify the best fit.",
+        "ZA Cricket has four bats: The Monarch at S$399 for club and school Grade 2 cricket, The Eagle at S$599 for Grade 1 competitive cricket, The Signature at S$799 for a fully custom Grade 1 build, and The Viper at S$1,499 as the flagship player-grade bat. Your playing level, current bat weight, style, and budget will help identify the best fit.",
       actions: [
         { label: "Compare cricket bats", href: "/shop/bats" },
         { label: "Customise The Signature", href: "/product/the-signature" },
@@ -182,7 +183,7 @@ export function getFallbackAssistantReply(message: string): AssistantReply {
       answer:
         "For batting gloves, the Players Edition at S$40 uses classic sausage-finger protection for dependable training and match use. The limited Ghost Edition at S$50 is the all-white ZA option with segmented padding, a soft grip palm, and a secure wrist strap.",
       actions: [
-        { label: "Shop gloves", href: "/shop/gloves" },
+        { label: "Shop batting gloves", href: "/shop/gloves" },
         { label: "View Players Edition", href: "/product/players-edition-gloves" },
         { label: "View Ghost Edition", href: "/product/ghost-edition-gloves" },
       ],

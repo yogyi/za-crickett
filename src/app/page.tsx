@@ -1,4 +1,4 @@
-import { HeroCarousel } from "@/components/home/HeroCarousel";
+import { HeroBanner } from "@/components/home/HeroBanner";
 import { QuickNavPills } from "@/components/home/QuickNavPills";
 import { TrustBar } from "@/components/home/TrustBar";
 import { FeaturedProducts } from "@/components/home/FeaturedProducts";
@@ -10,7 +10,7 @@ import { FinalCTA } from "@/components/home/FinalCTA";
 export default function HomePage() {
   return (
     <>
-      <HeroCarousel />
+      <HeroBanner />
       <QuickNavPills />
       <TrustBar />
       <FeaturedProducts />

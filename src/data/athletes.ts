@@ -1,11 +1,11 @@
 import type { Athlete } from "@/types";
 
-/** ZA STARS SELECT — order matches KARM athlete brief. */
+/** ZA STARS SELECT — only athletes with HD jersey portraits. */
 export const athletes: Athlete[] = [
   {
     id: "suryansh",
     name: "Suryansh Gulecha",
-    role: "Opening Batter",
+    role: "",
     region: "Singapore",
     image: "/images/athletes/suryansh-gulecha.jpg",
     imageFocus: "object-cover object-top",
@@ -36,7 +36,7 @@ export const athletes: Athlete[] = [
   {
     id: "mahiyu",
     name: "Mahiyu Bhatia",
-    role: "Middle Order",
+    role: "",
     region: "Singapore",
     image: "/images/athletes/mahiyu-bhatia.jpg",
     imageFocus: "object-cover object-top",
@@ -61,7 +61,7 @@ export const athletes: Athlete[] = [
   {
     id: "aslan",
     name: "Aslan Jafri",
-    role: "All-Rounder",
+    role: "",
     region: "Singapore",
     image: "/images/athletes/aslan-jafri.jpg",
     imageFocus: "object-cover object-top",
@@ -87,7 +87,7 @@ export const athletes: Athlete[] = [
   {
     id: "shahid",
     name: "Shahid Wasif",
-    role: "Top Order",
+    role: "",
     region: "Hong Kong",
     image: "/images/athletes/shahid-wasif.jpg",
     imageFocus: "object-cover object-top",
@@ -108,35 +108,9 @@ export const athletes: Athlete[] = [
     ],
   },
   {
-    id: "hafeez",
-    name: "Hafeez Khan",
-    role: "Batter",
-    region: "Hong Kong",
-    image: "/images/athletes/hafeez-khan-studio.jpg",
-    imageFocus: "object-contain object-bottom",
-    featured: true,
-    bio: "Hong Kong pathway batter recognised as Best Batter and Player of the Series on Hong Kong, China Men’s A tour to Malaysia, with experience across age-group and senior representative cricket.",
-    records: [
-      "Best Batter & Player of the Series — Hong Kong, China Men’s A tour to Malaysia",
-    ],
-    experience: [
-      "U16 Hong Kong national team",
-      "Hong Kong A series against Bahrain",
-      "Hong Kong A series against Malaysia A",
-      "Asian Games Qualifiers",
-      "One-day series against Namibia",
-      "T20 tri-series against Nigeria and Namibia",
-    ],
-    achievements: [
-      "Best Batter & Player of the Series — HK Men’s A tour to Malaysia",
-      "Hong Kong A representative",
-      "Asian Games Qualifiers",
-    ],
-  },
-  {
     id: "meet",
     name: "Meet Bhavsar",
-    role: "Sponsored athlete",
+    role: "",
     region: "Kuwait",
     image: "/images/athletes/meet-bhavsar.jpg",
     imageFocus: "object-cover object-top",
@@ -148,3 +122,4 @@ export const athletes: Athlete[] = [
 export const singaporeAthletes = athletes.filter((a) => a.region === "Singapore");
 export const hongKongAthletes = athletes.filter((a) => a.region === "Hong Kong");
 export const kuwaitAthletes = athletes.filter((a) => a.region === "Kuwait");
+export const malaysiaAthletes = athletes.filter((a) => a.region === "Malaysia");

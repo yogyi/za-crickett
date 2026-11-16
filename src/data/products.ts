@@ -76,11 +76,11 @@ export const categoryMeta: Record<
 > = {
   bats: {
     label: "Bats",
-    description: "English willow crafted for Singapore conditions.",
+    description: "English willow bats for club, competitive, and custom play.",
     image: monarchImages[0],
   },
   gloves: {
-    label: "Gloves",
+    label: "Batting Gloves",
     description: "Lightweight protection with pro-level feel.",
     image: playersGlovesImages[0],
   },
@@ -127,7 +127,7 @@ export const products: Product[] = [
     tagline: "Custom Grade 1 English Willow",
     image: signatureImages[0],
     images: signatureImages,
-    badge: "Flagship",
+    badge: "Custom",
     inStock: true,
     features: [
       "Same premium Grade 1 English willow as the Eagle",
@@ -212,6 +212,26 @@ export const products: Product[] = [
       "Solid pick-up for club and school cricket",
       "Consistent performance",
       "The entry bat in the ZA range",
+    ],
+  },
+  {
+    id: "bat-viper",
+    slug: "the-viper",
+    name: "Viper Edition",
+    price: 1499,
+    category: "bats",
+    description:
+      "Our flagship edition, built from the finest willow we source for players seeking our highest level of performance.",
+    tagline: "Player Grade Willow · Flagship",
+    image: PLACEHOLDER,
+    images: [PLACEHOLDER],
+    badge: "Flagship",
+    inStock: true,
+    features: [
+      "Player-grade willow",
+      "Finest willow we source",
+      "Built for the highest level of performance",
+      "Flagship of the ZA bat range",
     ],
   },
   {
@@ -361,7 +381,7 @@ export const products: Product[] = [
     price: 50,
     category: "services",
     description:
-      "Full match-ready bat care bundle — knocking and oiling plus epoxy toe guard and a fresh grip for Singapore matting and hard surfaces.",
+      "Full match-ready bat care bundle — knocking and oiling plus epoxy toe guard and a fresh grip for matting and hard surfaces.",
     tagline: "Bundle",
     image: PLACEHOLDER,
     badge: "Recommended",
@@ -413,10 +433,19 @@ export function getProductsByCategory(category: ProductCategory): Product[] {
   const filtered = products.filter((p) => p.category === category);
 
   if (category === "bats") {
-    const batOrder = ["bat-monarch", "bat-eagle", "bat-signature"];
+    const batOrder = [
+      "bat-monarch",
+      "bat-eagle",
+      "bat-signature",
+      "bat-viper",
+    ];
     return [...filtered].sort(
       (a, b) => batOrder.indexOf(a.id) - batOrder.indexOf(b.id)
     );
+  }
+
+  if (category === "gloves") {
+    return [...filtered].sort((a, b) => a.price - b.price);
   }
 
   return filtered;

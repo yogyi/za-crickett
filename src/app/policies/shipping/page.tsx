@@ -17,7 +17,7 @@ const sections = [
   {
     title: "Processing Time",
     content:
-      "Orders are processed within 1–3 business days after we confirm payment in the WhatsApp chat. Custom bats need a further 1–10 business days for preparation before they are sent. We will tell you in that chat if a custom bat needs longer.",
+      "Orders are processed within 1–3 business days after payment is received. Custom bats need a further 1–10 business days for preparation before they are sent. We will tell you if a custom bat needs longer.",
   },
   {
     title: "Delivery Times",
@@ -32,7 +32,7 @@ const sections = [
   {
     title: "Order Tracking",
     content:
-      "When an order is sent, we message you the courier and tracking number on WhatsApp.",
+      "When an order is sent, we share the courier and tracking number by email or WhatsApp.",
   },
   {
     title: "Damaged in Transit",
@@ -56,7 +56,7 @@ export default function ShippingPolicyPage() {
     <PolicyLayout
       title="Shipping and Delivery Policy"
       sections={sections}
-      lastUpdated="28 September 2026"
+      lastUpdated="16 November 2026"
     />
   );
 }

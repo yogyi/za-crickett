@@ -51,8 +51,8 @@ export interface CartItem {
 export interface Athlete {
   id: string;
   name: string;
-  role: string;
-  region: "Singapore" | "Hong Kong" | "Kuwait";
+  role?: string;
+  region: "Singapore" | "Hong Kong" | "Kuwait" | "Malaysia";
   image: string;
   imageFocus?: string;
   /** Extra CSS scale for cards when the source portrait is framed small */

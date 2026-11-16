@@ -16,7 +16,7 @@ export function StatsMarquee() {
   const doubled = [...items, ...items];
 
   return (
-    <section className="bg-gradient-to-r from-brand via-brand-light to-violet-600 text-white py-3.5 overflow-hidden border-y border-white/10">
+    <section className="bg-zinc-950 text-white py-3.5 overflow-hidden border-y border-white/10">
       <div className="animate-marquee flex whitespace-nowrap">
         {doubled.map((item, i) => (
           <span key={`${item}-${i}`} className="inline-flex items-center mx-4 sm:mx-6 text-sm font-medium">

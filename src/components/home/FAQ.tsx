@@ -30,13 +30,13 @@ const faqs = [
     icon: Question,
     question: "What products do you sell?",
     answer:
-      "Monarch, Eagle, and Signature bats; Players, Ghost, and AS04 batting gloves; Players batting pads; keeping gloves and pads; and the custom duffel bag.",
+      "Monarch, Eagle, Signature, and Viper bats; Players, Ghost, and AS04 batting gloves; Players batting pads; keeping gloves and pads; and the custom duffel bag.",
   },
   {
     icon: Ruler,
     question: "How do I choose the right bat weight?",
     answer:
-      "Juniors 2.7–2.8 lbs, club 2.9–2.10 lbs, power 2.11+. See Tips & Toolkit or contact us for personalised advice.",
+      "Juniors about 1100–1140 g, club about 1160–1200 g, and power-focused players about 1220 g and up. See Tips & Toolkit or contact us for personalised advice.",
   },
   {
     icon: Question,
@@ -57,7 +57,7 @@ export function FAQ() {
     <section className="py-8 sm:py-12 lg:py-16 bg-white">
       <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-5 sm:mb-8">
-          <span className="inline-block px-3 py-1 rounded-full bg-brand-subtle text-brand text-[10px] sm:text-xs font-semibold uppercase tracking-wider mb-2">
+          <span className="inline-block text-[10px] sm:text-xs font-semibold uppercase tracking-[0.2em] text-zinc-500 mb-2">
             Got questions?
           </span>
           <h2 className="text-xl sm:text-3xl lg:text-4xl font-bold tracking-tight text-zinc-900">

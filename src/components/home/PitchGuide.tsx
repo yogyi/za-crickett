@@ -15,10 +15,10 @@ const pitches = [
     id: "synthetic",
     icon: House,
     title: "Synthetic & matting",
-    subtitle: "Most club nets & school grounds",
+    subtitle: "Club nets & school grounds",
     gear: [
       "Use a toe guard — surfaces are harder on bat edges",
-      "Medium-weight bat (2.10–2.11 lbs) for control",
+      "Medium-weight bat (1160–1220 g) for control",
       "Players Edition pads handle repeated impact well",
     ],
     tip: "Ask us about toe guards and grip options for hard matting surfaces.",
@@ -28,7 +28,7 @@ const pitches = [
     id: "turf",
     icon: Tree,
     title: "Turf wickets",
-    subtitle: "CCA, Padang-style grounds",
+    subtitle: "Match and outdoor grounds",
     gear: [
       "Lighter pick-up bats work — ball comes onto the bat",
       "Breathable gloves matter in humid afternoon sessions",
@@ -41,9 +41,9 @@ const pitches = [
     id: "indoor",
     icon: CloudRain,
     title: "Indoor nets",
-    subtitle: "Year-round training in SG",
+    subtitle: "Year-round indoor training",
     gear: [
-      "Lighter bat (2.9–2.10 lbs) for quick hands",
+      "Lighter bat (1160–1200 g) for quick hands",
       "Ghost Edition gloves — extra ventilation",
       "Knock in new bats before hard indoor balls",
     ],
@@ -52,17 +52,17 @@ const pitches = [
   },
 ];
 
-export function SingaporePitchGuide() {
+export function PitchGuide() {
   const [active, setActive] = useState(pitches[0].id);
   const current = pitches.find((p) => p.id === active) ?? pitches[0];
 
   return (
-    <section className="py-16 sm:py-20 lg:py-28 bg-brand-gradient-soft border-y border-border/50">
+    <section className="py-16 sm:py-20 lg:py-28 bg-zinc-50 border-y border-border">
       <div className="max-w-[1800px] mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-8 sm:mb-10">
-          <span className="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full bg-white text-brand text-xs font-semibold uppercase tracking-wider mb-4 shadow-sm">
+          <span className="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-[0.2em] text-zinc-500 mb-4">
             <Sun size={14} weight="fill" className="text-accent-warm" />
-            Singapore playbook
+            Pitch guide
           </span>
           <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold tracking-tight text-zinc-900">
             Gear picks for where you play
@@ -73,7 +73,6 @@ export function SingaporePitchGuide() {
           </p>
         </div>
 
-        {/* Mobile: pill tabs */}
         <div className="flex gap-2 overflow-x-auto pb-2 -mx-1 px-1 snap-scroll-x lg:hidden mb-6">
           {pitches.map((pitch) => (
             <button
@@ -92,7 +91,6 @@ export function SingaporePitchGuide() {
         </div>
 
         <div className="grid lg:grid-cols-12 gap-6 lg:gap-8">
-          {/* Desktop tabs */}
           <div className="hidden lg:flex lg:col-span-4 flex-col gap-3">
             {pitches.map((pitch) => (
               <button

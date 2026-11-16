@@ -17,11 +17,10 @@ export function AthleteSpotlight() {
               ZA Stars Select
             </p>
             <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold tracking-tight leading-[1.05]">
-              Athletes who wear the purple
+              Athletes who wear ZA
             </h2>
             <p className="mt-2 text-zinc-400 text-sm leading-relaxed">
-              Sponsored players from Singapore and Hong Kong testing ZA gear in
-              real competition.
+              Sponsored players testing ZA gear in real competition.
             </p>
           </div>
           <Link
@@ -41,7 +40,7 @@ export function AthleteSpotlight() {
           ))}
         </div>
 
-        <div className="hidden lg:grid lg:grid-cols-3 xl:grid-cols-6 gap-4 lg:gap-5">
+        <div className="hidden lg:grid lg:grid-cols-3 xl:grid-cols-5 gap-4 lg:gap-5">
           {featured.map((athlete) => (
             <AthleteCard key={athlete.id} athlete={athlete} variant="feature" />
           ))}

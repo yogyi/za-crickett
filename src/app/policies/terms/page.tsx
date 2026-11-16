@@ -17,7 +17,7 @@ const sections = [
   {
     title: "2. Definitions",
     content:
-      '"Customer", "User", or "you" means a person who uses the Site or contacts us about a product. "Order" means an order we confirm with you on WhatsApp. There is no customer account on this Site. "Products" means the cricket equipment listed on the Site.',
+      '"Customer", "User", or "you" means a person who uses the Site or contacts us about a product. "Order" means a purchase completed through card checkout on the Site, or an order we confirm with you on WhatsApp. There is no customer account on this Site. "Products" means the cricket equipment listed on the Site.',
   },
   {
     title: "3. Eligibility",
@@ -32,7 +32,7 @@ const sections = [
   {
     title: "5. No customer accounts",
     content:
-      "This Site does not offer customer accounts or saved login details. An order is confirmed in WhatsApp. You are responsible for the name, phone number, and delivery address you send in that chat.",
+      "This Site does not offer customer accounts or saved login details. You can buy on the Site by card checkout. At checkout you enter the email, name, and delivery address needed to fulfil the order. You can also enquire or order on WhatsApp. You are responsible for the details you provide being accurate.",
   },
   {
     title: "6. Product Information",
@@ -42,22 +42,22 @@ const sections = [
   {
     title: "7. Product Availability",
     content:
-      "Products are subject to availability. The cart is saved in your browser and does not reserve an item. If an item is unavailable, we tell you on WhatsApp before you pay. We may then offer another item or cancel that part of the order. If you have already paid and we cancel, we refund you in that same chat.",
+      "Products are subject to availability. The cart is saved in your browser and does not reserve an item. If an item is unavailable after you pay, we contact you and may offer another item or cancel that part of the order. Card payments are refunded through the same card payment provider. WhatsApp orders are refunded in that chat.",
   },
   {
     title: "8. Orders and Contract Formation",
     content:
-      "Buy on WhatsApp opens a chat that names the product and asks about your game, grip, level, and the bat you use now. It does not include the price. Ordering from the cart opens WhatsApp with the items, the published price, and the delivery fee. Either message is your offer to buy. We accept it when we confirm the order in the chat. The Site does not send a separate automatic order confirmation.\n\nBefore we confirm, we may decline an order if the item is unavailable, the published price is an obvious error, we cannot deliver to the address, or we suspect fraud. If you have already paid and we then cancel, we refund you in the same WhatsApp chat.",
+      "Buy now and Pay now open card checkout on the Site. Completing payment is your offer to buy. We accept that order when payment succeeds. The payment provider emails a receipt. Ask on WhatsApp opens a chat about the product and your game; it is not a completed purchase. You may also place an order on WhatsApp; we accept it when we confirm it in that chat.\n\nWe may decline or cancel an order if the item is unavailable, the published price is an obvious error, we cannot deliver to the address, or we suspect fraud. If you have already paid and we then cancel, card payments are refunded through the same card payment provider, and WhatsApp orders are refunded in that chat.",
   },
   {
     title: "9. Prices and Promotions",
     content:
-      "Prices on the product pages are in Singapore dollars. Card checkout charges that published price. It is also the price we confirm if you order on WhatsApp.\n\nDelivery is extra and is also shown on the product page: S$4.99 when the goods total is under S$75, and S$9.99 when the goods total is S$75 or more. Card checkout adds that same delivery fee. Some deliveries outside Singapore cost more. If so, we state that fee in the WhatsApp chat before you pay.\n\nA later price change on the Site does not change an order we have already confirmed. If a published price is an obvious mistake, we will tell you before you pay and you can cancel.",
+      "Prices on the product pages are in Singapore dollars. Card checkout charges that published price. It is also the price we confirm if you order on WhatsApp.\n\nDelivery is extra and is also shown on the product page: S$4.99 when the goods total is under S$75, and S$9.99 when the goods total is S$75 or more. Card checkout adds that same delivery fee. Some deliveries outside Singapore cost more. If so, we state that fee before you pay.\n\nA later price change on the Site does not change an order we have already accepted. If a published price is an obvious mistake, we will tell you and you can cancel for a refund.",
   },
   {
     title: "10. Payment",
     content:
-      "You can pay by card on Stripe’s checkout page, or place the order on WhatsApp and arrange payment in that chat. This Site does not store your card number. Stripe processes the card payment. You confirm that you are authorised to use the card or the payment method you choose.",
+      "You can pay by card at checkout on the Site. Card details are collected and processed by our payment provider. This Site does not store your card number. You can also enquire or arrange payment on WhatsApp. You confirm that you are authorised to use the card or the payment method you choose.",
   },
   {
     title: "11. Delivery",
@@ -97,7 +97,7 @@ const sections = [
   {
     title: "18. Site Availability",
     content:
-      "We aim to keep the Site available, but we do not guarantee uninterrupted or error-free access. We may pause the Site for maintenance or security. A pause does not cancel an order we have already confirmed on WhatsApp.",
+      "We aim to keep the Site available, but we do not guarantee uninterrupted or error-free access. We may pause the Site for maintenance or security. A pause does not cancel an order we have already accepted.",
   },
   {
     title: "19. Disclaimers",
@@ -166,7 +166,7 @@ export default function TermsPage() {
     <PolicyLayout
       title="Terms and Conditions"
       sections={sections}
-      lastUpdated="28 September 2026"
+      lastUpdated="16 November 2026"
     />
   );
 }

@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowRight, Sparkle } from "@phosphor-icons/react";
+import { ArrowRight } from "@phosphor-icons/react";
 import { TiltCard } from "@/components/ui/TiltCard";
 
 const stackImages = [
@@ -20,36 +20,31 @@ const stackImages = [
 
 export function FinalCTA() {
   return (
-    <section className="relative py-12 sm:py-16 lg:py-20 overflow-hidden">
-      <div className="absolute inset-0 bg-gradient-to-br from-brand via-brand-light to-violet-600" />
-      <div className="absolute inset-0 pattern-dots opacity-30" />
-      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-brand-glow/20 rounded-full blur-3xl animate-pulse-glow pointer-events-none" />
-
+    <section className="relative py-12 sm:py-16 lg:py-20 overflow-hidden bg-zinc-950">
       <div className="relative max-w-[1800px] mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid lg:grid-cols-2 gap-8 lg:gap-12 items-center">
           <div className="text-center lg:text-left order-2 lg:order-1">
-            <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/15 text-white/90 text-sm font-medium mb-4">
-              <Sparkle size={16} weight="fill" className="text-accent-warm" />
+            <p className="text-xs font-semibold uppercase tracking-[0.22em] text-accent-warm mb-4">
               Your next innings starts here
-            </div>
+            </p>
             <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold tracking-tight text-white leading-tight">
               Step up to the crease with confidence
             </h2>
-            <p className="mt-3 text-white/75 text-sm sm:text-base leading-relaxed max-w-lg mx-auto lg:mx-0">
-              Step up with gear tested on Singapore pitches by six sponsored
-              athletes — Grade 1 English willow bats, gloves, and pads.
+            <p className="mt-3 text-zinc-400 text-sm sm:text-base leading-relaxed max-w-lg mx-auto lg:mx-0">
+              Step up with gear tested by sponsored athletes — Grade 1 English
+              willow bats, gloves, and pads.
             </p>
             <div className="mt-8 flex flex-col sm:flex-row flex-wrap gap-3 justify-center lg:justify-start">
               <Link
                 href="/shop"
-                className="inline-flex items-center justify-center gap-2 px-8 py-4 bg-white text-brand font-semibold rounded-xl hover:bg-accent-cream transition-colors active:scale-[0.98] shadow-lg shadow-black/10 w-full sm:w-auto"
+                className="inline-flex items-center justify-center gap-2 px-8 py-4 bg-white text-zinc-950 font-semibold rounded-xl hover:bg-zinc-100 transition-colors active:scale-[0.98] w-full sm:w-auto"
               >
                 Shop the collection
                 <ArrowRight size={18} weight="bold" />
               </Link>
               <Link
                 href="/contact"
-                className="inline-flex items-center justify-center gap-2 px-8 py-4 border-2 border-white/30 text-white font-semibold rounded-xl hover:bg-white/10 transition-colors active:scale-[0.98] w-full sm:w-auto"
+                className="inline-flex items-center justify-center gap-2 px-8 py-4 border border-white/25 text-white font-semibold rounded-xl hover:bg-white/5 transition-colors active:scale-[0.98] w-full sm:w-auto"
               >
                 Get sizing help
               </Link>

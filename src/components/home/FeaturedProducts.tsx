@@ -11,13 +11,11 @@ const featured = products.filter((p) =>
 
 export function FeaturedProducts() {
   return (
-    <section className="py-12 sm:py-16 lg:py-20 bg-brand-gradient-soft relative overflow-hidden">
-      <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[800px] h-64 bg-brand-glow/5 rounded-full blur-3xl pointer-events-none" />
-
+    <section className="py-12 sm:py-16 lg:py-20 bg-white">
       <div className="max-w-[1800px] mx-auto px-4 sm:px-6 lg:px-8 relative">
         <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-4 mb-8 sm:mb-10">
           <div>
-            <span className="inline-block px-4 py-1.5 rounded-full bg-white text-brand text-xs font-semibold uppercase tracking-wider mb-3 shadow-sm">
+            <span className="inline-block text-xs font-semibold uppercase tracking-[0.2em] text-zinc-500 mb-3">
               Fan favourites
             </span>
             <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold tracking-tight text-zinc-900">

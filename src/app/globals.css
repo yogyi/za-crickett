@@ -1,18 +1,19 @@
 @import "tailwindcss";
 
 :root {
+  /* EM / SM style: white shop floor, ink actions, gold accents */
   --background: #ffffff;
-  --foreground: #18181b;
-  --surface: #f8f6fb;
-  --muted: #71717a;
-  --border: #e8e4ef;
-  --brand: #4b2e63;
-  --brand-light: #7c4dab;
-  --brand-dark: #3a234d;
-  --brand-subtle: #f3eef7;
-  --brand-glow: #a855f7;
-  --accent-warm: #f59e0b;
-  --accent-cream: #fff7ed;
+  --foreground: #0a0a0a;
+  --surface: #f5f5f5;
+  --muted: #737373;
+  --border: #e5e5e5;
+  --brand: #0a0a0a;
+  --brand-light: #262626;
+  --brand-dark: #000000;
+  --brand-subtle: #f4f4f5;
+  --brand-glow: #c4a35a;
+  --accent-warm: #c4a35a;
+  --accent-cream: #fafafa;
 }
 
 @theme inline {
@@ -60,83 +61,53 @@ input[type="range"] {
 }
 
 ::selection {
-  background: #ddd6fe;
-  color: #3b0764;
+  background: #e5e5e5;
+  color: #0a0a0a;
 }
 
-/* Decorative backgrounds */
+/* Decorative backgrounds — restrained, shop-like */
 .bg-mesh-purple {
-  background-color: #e8ddf2;
+  background-color: #f5f5f5;
   background-image:
-    radial-gradient(at 20% 30%, rgba(124, 77, 171, 0.22) 0px, transparent 50%),
-    radial-gradient(at 80% 10%, rgba(168, 85, 247, 0.18) 0px, transparent 45%),
-    radial-gradient(at 60% 90%, rgba(75, 46, 99, 0.14) 0px, transparent 50%);
+    radial-gradient(at 20% 30%, rgba(0, 0, 0, 0.03) 0px, transparent 50%),
+    radial-gradient(at 80% 10%, rgba(196, 163, 90, 0.08) 0px, transparent 45%),
+    radial-gradient(at 60% 90%, rgba(0, 0, 0, 0.02) 0px, transparent 50%);
 }
 
 .bg-brand-gradient {
-  background: linear-gradient(135deg, #4b2e63 0%, #6b3d8f 45%, #7c4dab 100%);
+  background: linear-gradient(135deg, #0a0a0a 0%, #1a1a1a 45%, #262626 100%);
 }
 
 .bg-brand-gradient-soft {
-  background: linear-gradient(160deg, #f3eef7 0%, #faf8fc 40%, #fff7ed 100%);
+  background: #fafafa;
 }
 
 .text-gradient-brand {
-  background: linear-gradient(135deg, #4b2e63, #7c4dab, #a855f7);
+  background: linear-gradient(135deg, #0a0a0a, #404040, #c4a35a);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
 }
 
-.hero-bg-glow {
-  background-color: #3a234d;
-  background-image:
-    radial-gradient(circle at 78% 38%, rgba(168, 85, 247, 0.65) 0%, transparent 46%),
-    radial-gradient(circle at 18% 72%, rgba(124, 77, 171, 0.45) 0%, transparent 48%),
-    radial-gradient(circle at 50% 100%, rgba(59, 35, 77, 0.8) 0%, transparent 55%),
-    linear-gradient(135deg, #2d1a3d 0%, #4b2e63 42%, #6b3d8f 100%);
-}
-
-.hero-bg-deep {
-  background-color: #2d1a3d;
-  background-image:
-    radial-gradient(circle at 82% 22%, rgba(139, 92, 246, 0.55) 0%, transparent 42%),
-    radial-gradient(circle at 12% 78%, rgba(75, 46, 99, 0.7) 0%, transparent 50%),
-    linear-gradient(155deg, #1f1229 0%, #3a234d 45%, #5c3680 100%);
-}
-
-.hero-bg-warm {
-  background-color: #3d2454;
-  background-image:
-    radial-gradient(circle at 70% 32%, rgba(192, 132, 252, 0.5) 0%, transparent 44%),
-    radial-gradient(circle at 85% 75%, rgba(124, 77, 171, 0.55) 0%, transparent 46%),
-    linear-gradient(160deg, #2d1a3d 0%, #4b2e63 55%, #7c4dab 100%);
-}
-
-.hero-bg-signature {
-  background-color: #352045;
-  background-image:
-    radial-gradient(circle at 78% 28%, rgba(168, 85, 247, 0.5) 0%, transparent 42%),
-    radial-gradient(circle at 22% 68%, rgba(75, 46, 99, 0.6) 0%, transparent 48%),
-    linear-gradient(135deg, #1f1229 0%, #4b2e63 50%, #6b3d8f 100%);
-}
-
+.hero-bg-glow,
+.hero-bg-deep,
+.hero-bg-warm,
+.hero-bg-signature,
 .hero-bg-mesh {
-  background-color: #3a234d;
+  background-color: #0a0a0a;
   background-image:
-    radial-gradient(at 22% 28%, rgba(168, 85, 247, 0.35) 0px, transparent 50%),
-    radial-gradient(at 78% 12%, rgba(124, 77, 171, 0.4) 0px, transparent 45%),
-    radial-gradient(at 58% 88%, rgba(75, 46, 99, 0.5) 0px, transparent 50%),
-    linear-gradient(160deg, #2d1a3d 0%, #4b2e63 100%);
+    radial-gradient(circle at 78% 28%, rgba(196, 163, 90, 0.18) 0%, transparent 46%),
+    radial-gradient(circle at 18% 72%, rgba(255, 255, 255, 0.06) 0%, transparent 48%),
+    linear-gradient(155deg, #000000 0%, #141414 55%, #1f1f1f 100%);
 }
 
 .pattern-dots-light {
-  background-image: radial-gradient(circle, rgba(255, 255, 255, 0.12) 1px, transparent 1px);
+  background-image: radial-gradient(circle, rgba(255, 255, 255, 0.1) 1px, transparent 1px);
   background-size: 22px 22px;
 }
 
 .pattern-dots {
-  background-image: radial-gradient(circle, rgba(75, 46, 99, 0.08) 1px, transparent 1px);
+  background-image: radial-gradient(circle, rgba(0, 0, 0, 0.06) 1px, transparent 1px);
   background-size: 20px 20px;
 }
 
@@ -281,15 +252,15 @@ input[type="range"] {
   background:
     radial-gradient(
       ellipse 75% 55% at 72% 18%,
-      rgba(168, 85, 247, 0.32),
+      rgba(196, 163, 90, 0.16),
       transparent 62%
     ),
     radial-gradient(
       ellipse 55% 45% at 12% 88%,
-      rgba(124, 58, 237, 0.28),
+      rgba(255, 255, 255, 0.05),
       transparent 60%
     ),
-    linear-gradient(158deg, #170e29 0%, #2b1743 48%, #1b1030 100%);
+    linear-gradient(158deg, #000000 0%, #121212 48%, #0a0a0a 100%);
 }
 
 .hero-floodlight {
@@ -299,8 +270,8 @@ input[type="range"] {
   height: 90%;
   background: linear-gradient(
     to bottom,
-    rgba(233, 213, 255, 0.16),
-    rgba(233, 213, 255, 0.03) 55%,
+    rgba(255, 255, 255, 0.1),
+    rgba(255, 255, 255, 0.02) 55%,
     transparent 80%
   );
   filter: blur(28px);
@@ -334,15 +305,15 @@ input[type="range"] {
   border-radius: 9999px;
   border: 1.5px dashed rgba(255, 255, 255, 0.16);
   box-shadow:
-    inset 0 0 80px rgba(168, 85, 247, 0.14),
-    0 0 120px rgba(147, 51, 234, 0.22);
+    inset 0 0 80px rgba(196, 163, 90, 0.08),
+    0 0 120px rgba(0, 0, 0, 0.35);
 }
 
 .hero-product-glow {
   background: radial-gradient(
     circle,
-    rgba(192, 132, 252, 0.4) 0%,
-    rgba(147, 51, 234, 0.18) 45%,
+    rgba(196, 163, 90, 0.28) 0%,
+    rgba(255, 255, 255, 0.06) 45%,
     transparent 70%
   );
   filter: blur(30px);
