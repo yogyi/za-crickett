@@ -14,21 +14,19 @@ export function ProductPageContent({ product }: ProductPageContentProps) {
   const [variant, setVariant] = useState(product.variants?.[0]?.label ?? "");
   const [imageIndex, setImageIndex] = useState(0);
 
-  const hasVariantImages = Boolean(product.variants?.some((v) => v.image));
-
-  const variantIndex = Math.max(
-    0,
-    product.variants?.findIndex((v) => v.label === variant) ?? 0
-  );
+  const selectedVariant = product.variants?.find((v) => v.label === variant);
+  const baseGallery = product.images?.length
+    ? product.images
+    : [product.image];
 
   const galleryImages = useMemo(() => {
-    if (hasVariantImages && product.variants) {
-      return product.variants.map((v) => v.image ?? product.image);
-    }
-    return product.images?.length ? product.images : [product.image];
-  }, [product, hasVariantImages]);
-
-  const activeIndex = hasVariantImages ? variantIndex : imageIndex;
+    const colourPhoto = selectedVariant?.image;
+    if (!colourPhoto) return baseGallery;
+    // Dedicated colour shot (e.g. red) — show that photo only
+    if (!baseGallery.includes(colourPhoto)) return [colourPhoto];
+    // Default colour (e.g. white) — keep the full studio gallery
+    return baseGallery;
+  }, [baseGallery, selectedVariant?.image]);
 
   // Keep image index in range when switching products / gallery sizes
   useEffect(() => {
@@ -37,12 +35,17 @@ export function ProductPageContent({ product }: ProductPageContentProps) {
   }, [product.id, product.variants]);
 
   useEffect(() => {
+    // Jump to the colour photo when the shopper picks a colour with its own image
+    setImageIndex(0);
+  }, [selectedVariant?.id]);
+
+  useEffect(() => {
     setImageIndex((prev) =>
       Math.min(prev, Math.max(galleryImages.length - 1, 0))
     );
   }, [galleryImages.length]);
 
-  const displayImage = galleryImages[activeIndex] ?? product.image;
+  const displayImage = galleryImages[imageIndex] ?? product.image;
 
   return (
     <div className="grid lg:grid-cols-2 gap-8 lg:gap-16 min-w-0">
@@ -51,15 +54,8 @@ export function ProductPageContent({ product }: ProductPageContentProps) {
           name={product.name}
           image={displayImage}
           images={galleryImages}
-          activeIndex={activeIndex}
-          onActiveChange={(index) => {
-            if (hasVariantImages) {
-              const next = product.variants?.[index];
-              if (next) setVariant(next.label);
-              return;
-            }
-            setImageIndex(index);
-          }}
+          activeIndex={imageIndex}
+          onActiveChange={setImageIndex}
         />
         {product.badge && (
           <span className="inline-block mt-4 px-3 py-1.5 bg-brand text-white text-xs font-semibold rounded-full">

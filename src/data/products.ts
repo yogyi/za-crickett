@@ -241,15 +241,40 @@ export const products: Product[] = [
     price: 90,
     category: "pads",
     description:
-      "Reliable standard protection for training and match play. Available in all colours — the photos show the white set. Confirm your colour on WhatsApp.",
+      "Reliable standard protection for training and match play. Choose white, red, green, or black — gallery photos show white and red.",
+    tagline: "Colour choice",
     image: playersPadsImages[0],
     images: playersPadsImages,
     inStock: true,
+    variants: [
+      {
+        id: "pads-white",
+        label: "White",
+        color: "#f5f5f5",
+        image: playersPadsImages[0],
+      },
+      {
+        id: "pads-red",
+        label: "Red",
+        color: "#dc2626",
+        image: "/images/products/pads/players-pads-red.jpg",
+      },
+      {
+        id: "pads-green",
+        label: "Green",
+        color: "#15803d",
+      },
+      {
+        id: "pads-black",
+        label: "Black",
+        color: "#171717",
+      },
+    ],
     features: [
       "Players batting pads",
-      "Available in all colours",
+      "Colours: white, red, green, black",
       "Reliable protection for training and match play",
-      "Confirm the colour on WhatsApp",
+      "Pick your colour before checkout",
     ],
   },
   {
@@ -259,14 +284,22 @@ export const products: Product[] = [
     price: 65,
     category: "wicket-keeping",
     description:
-      "Streamlined wicketkeeping pads designed for comfort and mobility. Available in all colours.",
+      "Streamlined wicketkeeping pads designed for comfort and mobility. Choose white, red, green, or black — product photos show the white set.",
+    tagline: "Colour choice",
     image: keepingPadsImages[0],
     images: keepingPadsImages,
     inStock: true,
+    variants: [
+      { id: "wk-pads-white", label: "White", color: "#f5f5f5", image: keepingPadsImages[0] },
+      { id: "wk-pads-red", label: "Red", color: "#dc2626" },
+      { id: "wk-pads-green", label: "Green", color: "#15803d" },
+      { id: "wk-pads-black", label: "Black", color: "#171717" },
+    ],
     features: [
       "Keeping pads",
       "Designed for comfort and mobility behind the stumps",
-      "Available in all colours",
+      "Colours: white, red, green, black",
+      "Pick your colour before checkout",
     ],
   },
   {
