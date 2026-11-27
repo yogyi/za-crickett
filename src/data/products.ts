@@ -241,7 +241,7 @@ export const products: Product[] = [
     price: 90,
     category: "pads",
     description:
-      "Reliable standard protection for training and match play. Choose white, red, green, or black — gallery photos show white and red.",
+      "Reliable standard protection for training and match play. Choose white, red, green, or black — each colour has its own photo.",
     tagline: "Colour choice",
     image: playersPadsImages[0],
     images: playersPadsImages,
@@ -263,11 +263,13 @@ export const products: Product[] = [
         id: "pads-green",
         label: "Green",
         color: "#15803d",
+        image: "/images/products/pads/players-pads-green.jpg",
       },
       {
         id: "pads-black",
         label: "Black",
         color: "#171717",
+        image: "/images/products/pads/players-pads-black.jpg",
       },
     ],
     features: [
