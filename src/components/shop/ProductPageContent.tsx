@@ -28,11 +28,12 @@ export function ProductPageContent({ product }: ProductPageContentProps) {
     return baseGallery;
   }, [baseGallery, selectedVariant?.image]);
 
-  // Keep image index in range when switching products / gallery sizes
+  // Reset colour when navigating to a different product
   useEffect(() => {
     setImageIndex(0);
     setVariant(product.variants?.[0]?.label ?? "");
-  }, [product.id, product.variants]);
+    // eslint-disable-next-line react-hooks/exhaustive-deps -- only reset on product change
+  }, [product.id]);
 
   useEffect(() => {
     // Jump to the colour photo when the shopper picks a colour with its own image
@@ -51,6 +52,7 @@ export function ProductPageContent({ product }: ProductPageContentProps) {
     <div className="grid lg:grid-cols-2 gap-8 lg:gap-16 min-w-0">
       <div className="min-w-0">
         <ProductGallery
+          key={selectedVariant?.id ?? "default"}
           name={product.name}
           image={displayImage}
           images={galleryImages}

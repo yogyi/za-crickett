@@ -87,8 +87,12 @@ export function ProductDetailClient({
   const [internalVariant, setInternalVariant] = useState(
     product.variants?.[0]?.label ?? ""
   );
-  const variant = controlledVariant ?? internalVariant;
-  const setVariant = onVariantChange ?? setInternalVariant;
+  const isVariantControlled = controlledVariant !== undefined;
+  const variant = isVariantControlled ? controlledVariant : internalVariant;
+  const setVariant = (next: string) => {
+    if (!isVariantControlled) setInternalVariant(next);
+    onVariantChange?.(next);
+  };
   const [customization, setCustomization] = useState<Record<string, string>>(
     () => {
       const initial: Record<string, string> = {};
